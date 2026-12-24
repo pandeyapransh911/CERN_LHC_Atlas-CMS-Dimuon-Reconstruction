@@ -1,0 +1,35 @@
+{
+  "cutflow": [
+    {
+      "stage": "0_raw",
+      "events": 30000,
+      "eff": 1.0
+    },
+    {
+      "stage": "1_pt",
+      "events": 30000,
+      "eff": 1.0
+    },
+    {
+      "stage": "2_eta",
+      "events": 29714,
+      "eff": 0.9904666666666667
+    },
+    {
+      "stage": "3_os",
+      "events": 29714,
+      "eff": 0.9904666666666667
+    },
+    {
+      "stage": "4_iso",
+      "events": 26839,
+      "eff": 0.8946333333333333
+    }
+  ],
+  "fit": {
+    "bkg_model": "exponential",
+    "mean_gev": 92.47803602828448,
+    "sigma_gev": 8.678164483153708,
+    "chi2_ndf": 1.0264037923305793
+  }
+}
