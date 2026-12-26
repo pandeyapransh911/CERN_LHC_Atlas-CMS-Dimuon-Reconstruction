@@ -1,10 +1,5 @@
 # CERN_LHC_Atlas-CMS-Dimuon-Reconstruction
 
-[![CI](https://github.com/pandeyapransh911/CERN_LHC_Atlas-CMS-Dimuon-Reconstruction/actions/workflows/ci.yml/badge.svg)](https://github.com/pandeyapransh911/CERN_LHC_Atlas-CMS-Dimuon-Reconstruction/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Data Formats](https://img.shields.io/badge/Formats-ROOT%20%7C%20NanoAOD%20%7C%20Parquet%20%7C%20CSV-009688)
-![License](https://img.shields.io/badge/License-MIT-green)
-
 A reproducible, modular high-energy physics (HEP) analysis suite for opposite-sign dimuon ($\mu^+\mu^-$) event selection, relativistic invariant-mass reconstruction, resonance signal-plus-background fitting, systematic calibration scans, and ROOT/NanoAOD ingestion on LHC Open Data workflows[cite: 4, 8, 9].
 
 ---
